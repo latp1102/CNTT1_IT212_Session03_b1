@@ -1,0 +1,18 @@
+Chọn B
+Lý do lựa chọn
+
+Phương án B là tối ưu nhất vì Antigravity có thể index toàn bộ dự án, hiểu được mối liên hệ giữa Controller, Service, Repository và Security Filter. AI có đầy đủ ngữ cảnh của hệ thống nên có thể phân tích toàn bộ Checkout Flow và sinh ra tài liệu SRS chính xác hơn với các phần Pre-conditions, Main Flow và Exceptions.
+
+Đây cũng là cách phát huy đúng sức mạnh của công cụ học trong Session 10: Repository-wide Analysis, giảm thất thoát ngữ cảnh và tự động tổng hợp nghiệp vụ từ nhiều file liên quan.
+
+Nhược điểm của Phương án A
+
+Copilot Chat chỉ nhìn thấy từng đoạn code được chọn hoặc file đang mở. Người dùng phải tự ghép các thông tin từ nhiều file lại với nhau.
+
+Dễ xảy ra context loss, bỏ sót luồng xử lý hoặc các điều kiện bảo mật nằm ở những file khác.
+
+Nhược điểm của Phương án C
+
+Chỉ phân tích được các file được copy vào chat. Nếu thiếu file hoặc thiếu dependency liên quan thì AI sẽ không hiểu đầy đủ nghiệp vụ.
+
+Ngoài ra việc copy thủ công nhiều file lớn dễ vượt quá context window, gây mất thông tin và làm giảm độ chính xác của tài liệu SRS.
